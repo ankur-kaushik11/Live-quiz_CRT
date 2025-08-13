@@ -1,0 +1,46 @@
+/* public/style.css */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f9fafb;
+  color: #333;
+  padding: 20px;
+  margin: 0;
+}
+.container {
+  max-width: 700px;
+  margin: auto;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.05);
+}
+input[type="text"], button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+.option-btn {
+  margin-top: 10px;
+  font-weight: bold;
+  border: none;
+}
+.option-btn:nth-child(1) { background-color: #3B82F6; color: white; }
+.option-btn:nth-child(2) { background-color: #10B981; color: white; }
+.option-btn:nth-child(3) { background-color: #F97316; color: white; }
+.option-btn:nth-child(4) { background-color: #EF4444; color: white; }
+.qr {
+  text-align: center;
+  margin-top: 20px;
+}
+#results {
+  margin-top: 30px;
+}

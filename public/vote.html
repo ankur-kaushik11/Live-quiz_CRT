@@ -1,0 +1,27 @@
+<!-- public/vote.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Vote</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
+</head>
+<body class="bg-gradient-to-br from-green-300 via-blue-300 to-purple-400 min-h-screen flex items-center justify-center p-4 text-white">
+
+  <div class="bg-white text-gray-900 rounded-lg p-6 shadow-xl w-full max-w-lg">
+    <h1 class="text-2xl font-bold text-center mb-4 text-indigo-700">🗳️ Vote Now</h1>
+
+    <div id="questionBox">
+      <h2 id="currentQuestion" class="text-xl font-semibold mb-4 text-center">Waiting for question...</h2>
+      <form id="voteForm" class="space-y-2 flex flex-col items-start"></form>
+    </div>
+
+    <div id="thankYou" class="text-green-600 font-semibold text-center hidden mt-4">
+      ✅ Your vote has been recorded!
+    </div>
+  </div>
+
+  <script type="module" src="./vote.js"></script>
+</body>
+</html>
